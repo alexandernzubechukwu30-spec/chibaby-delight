@@ -1,0 +1,7 @@
+{
+  "name": "Chibaby’s Delight",
+  "description": "Premium pastry brand offering custom cakes, cupcakes, and gourmet desserts for every celebration.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
